@@ -1,0 +1,85 @@
+<html>
+
+<head>
+  <title>
+    my first web page
+
+  </title>
+  <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.0/css/all.css" integrity="sha384-lZN37f5QGtY3VHgisS14W3ExzMWZxybE1SJSEsQp9S+oqd12jhcu+A56Ebc1zFSJ" crossorigin="anonymous">
+
+    <!--Link Google Font files here-->
+    <link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet">
+
+    <!--Bootstrap4 CDN -->
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+    
+    <!--Use this for Carousel-->
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/js/bootstrap.bundle.min.js"></script>
+    <!--USe this for lightbox-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.8.2/css/lightbox.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.8.2/js/lightbox.min.js"></script>
+
+    <style>
+        .badge{
+            font-size: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Bage quiz game! </h1>
+        <h2>which badge represents danger</h2>
+        <span class="badge badge-primary" onclick="checkAnswer('primary')">
+        primary
+    </span>
+    <span class="badge badge-secondary" onclick="checkAnswer('secondary')">
+        secondary
+    </span>
+    <span class="badge badge-success" onclick="checkAnswer('success')">
+        success
+    </span>
+    <span class="badge badge-danger" onclick="checkAnswer('danger')">
+        danger
+    </span>
+    <span class="badge badge-warning" onclick="checkAnswer('warning')">
+        warning
+    </span>
+    <span class="badge badge-info" onclick="checkAnswer('info')">
+        info
+    </span>
+    <span class="badge badge-dark" onclick="checkAnswer('dark')">
+        dark
+    </span>
+    <span class="badge badge-light" onclick="checkAnswer('light')">
+        light
+    </span>
+
+    <div id="result"></div>
+
+    </div>
+
+    <script>
+        function checkAnswer(answer){
+            if (answer=="danger"){
+                document.getElementById("result").innerHTML="correct!"
+                document.getElementById("result").style.color="green"
+            }
+            else{
+                document.getElementById("result").innerHTML="Try Again!"
+                document.getElementById("result").style.color="red"
+            }
+        
+        }
+    </script>
+  
+</body>
+
+</html>
